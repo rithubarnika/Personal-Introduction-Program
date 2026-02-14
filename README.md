@@ -1,5 +1,6 @@
 # Personal-Introduction-Program
-The Personal Introduction Program is a beginner-friendly Python project designed to help new programmers practice using:  input() for gathering user information ,Variables for storing data ,print() for displaying output , f-strings for formatting text
+The Personal Introduction Program is a beginner-friendly Python project designed to help new programmers practice using:  input() for gathering user information ,Variables for storing data ,print() for displaying output , f-strings for formatting text.
+
 This simple interactive program asks the user for their name, age, and hobby, then generates a warm and friendly welcome message using their responses.
 
 Perfect for absolute beginners starting their Python journey! 🚀
@@ -76,6 +77,11 @@ Solution: Check: Missing parentheses,Missing quotes,Indentation mistakes
 
 *Problem: Program closes immediately,
 Solution: Run from terminal/command prompt instead of double-clicking the file.
+
+4.🚀 Output screenshot :
+
+<img width="944" height="345" alt="op" src="https://github.com/user-attachments/assets/99bc4759-59e5-489e-b446-ffffae8575f5" />
+
 
 5.📄 Resources : 
 
